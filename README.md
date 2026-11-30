@@ -4,10 +4,11 @@ A Portuguese medical dictionary built from several web sources, enriched with BE
 
 Developed for the *Natural Language Processing in Biomedical Engineering* course (MSc in Biomedical Engineering, University of Minho, 2024/2025).
 
-![Terms list](docs/terms.png)
-| Search | Term page | Categories |
-|---|---|---|
-| ![Search](docs/search.png) | ![Term page](docs/term.png) | ![Categories](docs/categories.png) |
+| Terms list | Search |
+|---|---|
+| ![Terms list](docs/terms.png) | ![Search](docs/search.png) |
+| **Term page** | **Categories** |
+| ![Term page](docs/term.png) | ![Categories](docs/categories.png) |
 
 
 ## Highlights
