@@ -1,0 +1,11 @@
+# Ficheiros intermédios e versões antigas (ficam só no computador)
+_arquivo/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/

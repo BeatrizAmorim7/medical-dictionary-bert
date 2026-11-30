@@ -1,0 +1,13 @@
+# Aplicação web
+flask>=3.0
+
+# Scraping
+requests
+beautifulsoup4
+
+# Processamento com BERT (notebooks)
+transformers
+torch
+scikit-learn
+numpy
+tqdm
