@@ -4,13 +4,6 @@ A Portuguese medical dictionary built from several web sources, enriched with BE
 
 Developed for the *Natural Language Processing in Biomedical Engineering* course (MSc in Biomedical Engineering, University of Minho, 2024/2025).
 
-| Terms list | Search |
-|---|---|
-| ![Terms list](docs/terms.png) | ![Search](docs/search.png) |
-| **Term page** | **Categories** |
-| ![Term page](docs/term.png) | ![Categories](docs/categories.png) |
-
-
 ## Highlights
 
 - **Data collection.** Scrapers for three Portuguese health sources (JPN, Hospital da Luz, CHLO), merged with an earlier dataset into one dictionary of **3,365 terms**.
@@ -43,6 +36,13 @@ python webapp/app.py
 ```
 
 Then open http://localhost:5000. To rerun the scrapers or notebooks, install everything with `pip install -r requirements.txt`.
+
+| Terms list | Search |
+|---|---|
+| ![Terms list](docs/terms.png) | ![Search](docs/search.png) |
+| **Term page** | **Categories** |
+| ![Term page](docs/term.png) | ![Categories](docs/categories.png) |
+
 
 ## Data sources
 
