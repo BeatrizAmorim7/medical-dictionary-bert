@@ -28,7 +28,7 @@ Python · Flask · Jinja2 · Bootstrap · JavaScript (DataTables) · Hugging Fac
 scraping/     scrapers for each source
 processing/   notebooks for merging, similarity and categorisation (kept for reference)
 webapp/       Flask app and the final dictionary (webapp/data/dicionario.json)
-docs/         report and presentation (in Portuguese)
+docs/         images for presentation
 ```
 
 ## Run locally
