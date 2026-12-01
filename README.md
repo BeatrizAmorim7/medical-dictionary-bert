@@ -37,6 +37,8 @@ python webapp/app.py
 
 Then open http://localhost:5000. To rerun the scrapers or notebooks, install everything with `pip install -r requirements.txt`.
 
+## Interface
+
 | Terms list | Search |
 |---|---|
 | ![Terms list](docs/terms.png) | ![Search](docs/search.png) |
